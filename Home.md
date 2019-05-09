@@ -9,6 +9,6 @@
 
 ## 各ドキュメント
 
-- [firebase](https://firebase.google.com/docs)
-- [reactjs](https://reactjs.org/docs/getting-started.html)
+- [Firebase](https://firebase.google.com/docs)
+- [React](https://reactjs.org/docs/getting-started.html)
 - [OnsenUI](https://ja.onsen.io/v2/api/react/)
