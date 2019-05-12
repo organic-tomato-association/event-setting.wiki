@@ -6,7 +6,7 @@
 
 ## 
 
-```
+```js
   componentDidMount() {
     const { event, newEvents } = this.props;
     window.history.pushState(null, newEvents[event].name, `/event/${event}`);
