@@ -4,7 +4,7 @@
 
 - [PushPageする時](https://gist.github.com/WakuwakuP/b24e6e9090caccc9002999bfd4955fff)
 
-## 
+## history
 
 ```js
   componentDidMount() {
